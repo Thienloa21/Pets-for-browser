@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Мои персонажи</title><link rel="stylesheet" href="popup.css">
+</head>
+<body class="instructions library">
+<main>
+  <header class="brand">
+    <img class="extension-icon" src="assets/icons/icon-48.png" width="36" height="36" alt="">
+    <h1>Мои персонажи</h1>
+  </header>
+  <div class="library-grid">
+    <section class="library-panel library-selection" aria-labelledby="active-heading">
+      <h2 id="active-heading">Активный персонаж</h2>
+      <div class="portrait"><canvas id="portrait" aria-label="Портрет персонажа"></canvas></div>
+      <label class="visually-hidden" for="character">Персонаж</label>
+      <div class="character-select"><select id="character"></select><button id="remove-character" type="button" hidden>Удалить</button></div>
+    </section>
+    <section class="library-panel" aria-labelledby="add-heading">
+      <h2 id="add-heading">Добавить персонажа</h2>
+      <form id="character-import">
+        <label for="import-name">Имя</label>
+        <input id="import-name" type="text" maxlength="40" required>
+        <label for="import-png">PNG с прозрачным фоном</label>
+        <input id="import-png" type="file" accept=".png,image/png" required>
+        <button type="submit">Добавить</button>
+      </form>
+      <p class="hint">Один PNG — статичная поза. Атлас 896 × 1344 — свои анимации.</p>
+      <div class="library-links">
+        <a href="assets/character-template.png" download="шаблон-персонажа.png">Шаблон PNG</a>
+        <a href="instructions.html" target="_blank" rel="noopener">Инструкция</a>
+      </div>
+    </section>
+  </div>
+  <p id="status" role="status"></p>
+</main>
+<script src="sprites.js"></script><script src="characters.js"></script><script src="character-library.js"></script>
+</body>
+</html>

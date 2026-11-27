@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Багровая чародейка</title><link rel="stylesheet" href="popup.css">
+</head>
+<body class="popup">
+<header class="brand">
+  <img class="extension-icon" src="assets/icons/icon-48.png" width="32" height="32" alt="">
+  <h1>Багровая чародейка</h1>
+</header>
+<main>
+  <section class="character-card" aria-label="Активный персонаж">
+    <div class="portrait"><canvas id="portrait" aria-label="Портрет персонажа"></canvas></div>
+    <div class="character-card-content">
+      <label class="field-label" for="character">Персонаж</label>
+      <div class="character-select"><select id="character"></select><button id="remove-character" type="button" hidden>Удалить</button></div>
+    </div>
+  </section>
+  <section class="preferences" aria-label="Настройки">
+    <label class="switch-row"><span>Показывать на сайтах</span><input id="enabled" type="checkbox" role="switch"></label>
+    <label class="switch-row"><span>Пауза анимации</span><input id="paused" type="checkbox" role="switch"></label>
+    <label class="switch-row"><span>Прыгать на элементы</span><input id="platforms" type="checkbox" role="switch"></label>
+  </section>
+  <div class="actions"><button id="ball" type="button">Магический шар</button><button id="wake" type="button">Разбудить</button></div>
+  <p id="status" role="status"></p>
+  <footer class="popup-footer"><a id="open-library" href="character-library.html" target="_blank" rel="noopener">Мои персонажи <span aria-hidden="true">↗</span></a></footer>
+</main>
+<script src="sprites.js"></script><script src="characters.js"></script><script src="character-library.js"></script><script src="popup.js"></script>
+</body>
+</html>
